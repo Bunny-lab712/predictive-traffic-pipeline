@@ -1,0 +1,6 @@
+# Ignore massive datasets
+US_Accidents_March23.csv
+archive (4).zip
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
